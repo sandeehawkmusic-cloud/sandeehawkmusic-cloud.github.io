@@ -53,7 +53,16 @@
       var lim=parseInt(list.getAttribute('data-limit'),10);
       var show=lim>0?released.slice(0,lim):released;
       list.textContent='';
-      show.forEach(function(ep){list.appendChild(card(ep));});
+      show.forEach(function(ep,i){
+        var c=card(ep);
+        if(i===0){
+          c.classList.add('ep-featured');
+          var badge=el('p','ep-badge','Latest');
+          var body=c.querySelector('.ep-body');
+          if(body) body.insertBefore(badge, body.firstChild);
+        }
+        list.appendChild(c);
+      });
     });
     // Show the next episode the moment it is released, if that's within the next 12 hours.
     var next=all.map(function(e){return Date.parse(e.releaseAt);}).filter(function(t){return t>now;}).sort(function(a,b){return a-b;})[0];

@@ -176,3 +176,18 @@ section:not(.hero):not(.latest):not(.watch) .btn:not(.btn-primary):not(.btn-suns
 .tribute .eyebrow{font-size:.95rem}
 .tribute-note{font-size:1.1rem;color:var(--cream);font-style:italic}
 .tribute-tag{color:var(--gold);font-weight:700;font-size:.85rem;margin:.1rem 0 .3rem}
+
+/* Music's Strangest Stories rebrand */
+.anchor-compat{display:block;position:relative;top:-80px;visibility:hidden}
+#strangest-stories{scroll-margin-top:80px}
+.weird-start{margin:-.6rem 0 1.8rem}
+.ep-badge{display:inline-block;align-self:flex-start;background:var(--sunset);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:.2rem .65rem;border-radius:999px;margin:0 0 .5rem}
+@media (min-width:760px){
+  .eps .ep-featured{grid-column:1/-1;padding:1.1rem}
+  .eps .ep-featured .ep-media{flex-basis:32%;max-width:260px}
+  .eps .ep-featured h3{font-size:1.75rem}
+  .eps .ep-featured .ep-body p:not(.ep-num):not(.links):not(.ep-badge){font-size:1.05rem}
+}
+.subscribe-cta{margin-top:2.2rem;padding:1.4rem 1.2rem;text-align:center;background:var(--cream);border:1px solid #eadcc4;border-top:4px solid var(--sunset);border-radius:var(--r);box-shadow:0 4px 14px rgba(90,55,32,.12)}
+.subscribe-cta p{margin:0;font-family:var(--display);font-size:1.2rem;color:var(--leather)}
+.subscribe-cta .btns{margin-top:1rem}
