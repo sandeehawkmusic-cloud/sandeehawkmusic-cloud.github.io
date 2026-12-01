@@ -202,5 +202,17 @@
     "facebookUrl": "https://www.facebook.com/reel/1135223535904649/",
     "thumbnail": "/images/weird-side-ep17-louie-louie-fbi.jpg",
     "thumbnailAlt": "A dim 1960s office at night with a desk lamp and stacks of papers, under the words \"The FBI vs. Louie Louie\""
+  },
+  {
+    "number": 18,
+    "title": "This Album Exists in Only One Copy. The Government Seized It.",
+    "kind": "singer/band",
+    "era": "2015-2024",
+    "summary": "Wu-Tang Clan's \"Once Upon a Time in Shaolin\" was made in a single copy, sealed in a hand-carved nickel-silver box, and can't be commercially released until 2103. Martin Shkreli bought it in 2015 for a reported $2 million; after his 2017 securities-fraud conviction, a court ordered it forfeited, and the government sold it in 2021 to a crypto art collective, PleasrDAO, that reportedly paid about $4 million. In 2024 the collective sued Shkreli, accusing him of keeping copies; he countersued, claiming he still owns half the copyrights.",
+    "releaseAt": "2026-12-01T09:00:00-06:00",
+    "youtubeUrl": null,
+    "facebookUrl": null,
+    "thumbnail": "/images/weird-side-ep18-wu-tang-one-copy.jpg",
+    "thumbnailAlt": "An ornate engraved silver box in a dark room, under the words \"One copy. Seized.\""
   }
 ]
