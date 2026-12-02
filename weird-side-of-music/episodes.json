@@ -210,9 +210,21 @@
     "era": "2015-2024",
     "summary": "Wu-Tang Clan's \"Once Upon a Time in Shaolin\" was made in a single copy, sealed in a hand-carved nickel-silver box, and can't be commercially released until 2103. Martin Shkreli bought it in 2015 for a reported $2 million; after his 2017 securities-fraud conviction, a court ordered it forfeited, and the government sold it in 2021 to a crypto art collective, PleasrDAO, that reportedly paid about $4 million. In 2024 the collective sued Shkreli, accusing him of keeping copies; he countersued, claiming he still owns half the copyrights.",
     "releaseAt": "2026-12-01T09:00:00-06:00",
-    "youtubeUrl": null,
+    "youtubeUrl": "https://www.youtube.com/watch?v=oBX66rdehI8",
     "facebookUrl": "https://www.facebook.com/reel/2348754385869894/",
     "thumbnail": "/images/weird-side-ep18-wu-tang-one-copy.jpg",
     "thumbnailAlt": "An ornate engraved silver box in a dark room, under the words \"One copy. Seized.\""
+  },
+  {
+    "number": 19,
+    "title": "They Played One Page of Piano Music 840 Times. It Took 18 Hours.",
+    "kind": "history",
+    "era": "c. 1893 / 1963",
+    "summary": "Around 1893, Erik Satie wrote \"Vexations,\" a short, eerie loop topped by a note about preparing yourself to play the motif 840 times in a row. In September 1963, John Cage organized a relay team of pianists at New York's Pocket Theatre who played it for 18 hours and 40 minutes, with a nickel refunded for every 20 minutes you stayed. The twist: some scholars argue Satie never demanded 840 plays at all.",
+    "releaseAt": "2026-12-02T09:00:00-06:00",
+    "youtubeUrl": null,
+    "facebookUrl": null,
+    "thumbnail": "/images/weird-side-ep19-satie-vexations.jpg",
+    "thumbnailAlt": "A lone piano on a dim stage lit by a single glow, under the words \"840 times. 18 hours.\""
   }
 ]
