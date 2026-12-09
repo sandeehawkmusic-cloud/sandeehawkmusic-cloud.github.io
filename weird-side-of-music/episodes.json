@@ -246,9 +246,21 @@
     "era": "1969",
     "summary": "In the fall of 1969, a rumor that Paul McCartney had died and been replaced swept U.S. campuses and radio, as fans hunted for \"clues\" on the Abbey Road cover and in records played backwards. Life magazine tracked him to his Scottish farm for a November 1969 cover declaring \"Paul is still with us,\" and in 1993 McCartney answered with a live album called Paul Is Live.",
     "releaseAt": "2026-12-08T09:00:00-06:00",
-    "youtubeUrl": null,
+    "youtubeUrl": "https://www.youtube.com/shorts/d7xHC9E9aVc",
     "facebookUrl": "https://www.facebook.com/reel/1141704268655980/",
     "thumbnail": "/images/weird-side-ep21-paul-is-dead.jpg",
     "thumbnailAlt": "Shadowy legs walking across a zebra crosswalk under the words \"A Beatle was 'dead'?\""
+  },
+  {
+    "number": 22,
+    "title": "Soviet Kids Gave the U.S. Ambassador a Wooden Eagle. It Was Listening.",
+    "kind": "history",
+    "era": "1945",
+    "summary": "In 1945, Soviet Young Pioneers gave U.S. Ambassador W. Averell Harriman a hand-carved Great Seal of the United States that hid a listening device with no battery and no wires, switched on by radio waves beamed from outside. Found in a 1952 security sweep and nicknamed \"The Thing,\" it was designed by Leon Theremin, inventor of the theremin, and in 1960 the U.S. showed the bugged seal at the United Nations.",
+    "releaseAt": "2026-12-09T09:00:00-06:00",
+    "youtubeUrl": null,
+    "facebookUrl": null,
+    "thumbnail": "/images/weird-side-ep22-theremin-great-seal-bug.jpg",
+    "thumbnailAlt": "A carved wooden eagle on a dark wood-paneled wall beside a lamp, under the words \"The eagle was listening\""
   }
 ]
