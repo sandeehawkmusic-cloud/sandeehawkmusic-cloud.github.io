@@ -191,3 +191,29 @@ section:not(.hero):not(.latest):not(.watch) .btn:not(.btn-primary):not(.btn-suns
 .subscribe-cta{margin-top:2.2rem;padding:1.4rem 1.2rem;text-align:center;background:var(--cream);border:1px solid #eadcc4;border-top:4px solid var(--sunset);border-radius:var(--r);box-shadow:0 4px 14px rgba(90,55,32,.12)}
 .subscribe-cta p{margin:0;font-family:var(--display);font-size:1.2rem;color:var(--leather)}
 .subscribe-cta .btns{margin-top:1rem}
+
+/* Sandee Hawk en Español (/#en-espanol and /en-espanol/) */
+#en-espanol{scroll-margin-top:80px}
+.espanol{border-top:4px solid var(--gold)}
+.espanol .es-h1{font-family:var(--display);font-size:clamp(2.2rem,6vw,3.2rem);color:var(--cream);letter-spacing:.01em;margin:0 0 .6em}
+.espanol .es-h1::after,.es-tracks .es-h2::after{content:"";display:block;width:64px;height:4px;margin-top:.45em;background:linear-gradient(90deg,var(--sunset),var(--gold));border-radius:2px}
+.es-tracks .es-h2{font-size:1.5rem;color:var(--cream)}
+.espanol .latest-grid{align-items:start}
+.espanol .es-lead{font-size:1.15rem;color:var(--cream)}
+.espanol .es-credits{font-size:.92rem;color:#bfa98c}
+.es-tracks{margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid #4a3020}
+.es-tracks h3{font-size:1.5rem;color:var(--cream)}
+.es-tracks h3 span{font-family:var(--body);font-size:.95rem;font-weight:600;color:var(--gold)}
+.es-tracks ol{columns:2;column-gap:2.5rem;margin:0;padding-left:1.6rem}
+.es-tracks li{padding:.2rem 0;break-inside:avoid}
+.es-tracks li::marker{color:var(--gold);font-weight:700}
+.es-more{margin:1.2rem 0 0}
+.es-more a{color:var(--gold);font-weight:700;text-decoration:none}
+.es-more a:hover{text-decoration:underline}
+.espanol .es-back a{color:var(--dust)}
+@media (min-width:760px){
+  .espanol .latest-grid{grid-template-columns:320px 1fr}
+}
+@media (max-width:520px){
+  .es-tracks ol{columns:1}
+}
