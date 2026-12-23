@@ -48,6 +48,8 @@ section:not(.hero):not(.latest):not(.watch) .btn:not(.btn-primary):not(.btn-suns
 .hero-grid{display:grid;gap:2rem;align-items:center}
 .hero h1{font-size:clamp(2.8rem,10vw,5.2rem);margin:0;color:var(--cream);text-shadow:0 3px 0 rgba(0,0,0,.35)}
 .tagline{font-size:clamp(1.12rem,2.6vw,1.4rem);color:var(--dust);max-width:34ch;margin:.7rem 0 0}
+.hero-cta{margin-top:1.15rem}
+.hero-cta .btn{padding:.7rem 1.15rem}
 .hero-art{position:relative}
 .hero-art img{border-radius:18px;box-shadow:0 24px 55px rgba(0,0,0,.5);border:3px solid rgba(232,168,58,.55);max-width:440px;width:100%;margin-inline:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 18%}
 .listen-label{margin:1.5rem 0 .55rem;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:var(--gold)}
@@ -72,6 +74,8 @@ section:not(.hero):not(.latest):not(.watch) .btn:not(.btn-primary):not(.btn-suns
 .merch-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem}
 .nav ul a.nav-merch{color:var(--gold)}
 .nav ul a.nav-merch:hover{color:var(--cream)}
+.nav ul a.nav-youtube{color:var(--gold)}
+.nav ul a.nav-youtube:hover{color:var(--cream)}
 
 /* about */
 .about{background:var(--cream)}
