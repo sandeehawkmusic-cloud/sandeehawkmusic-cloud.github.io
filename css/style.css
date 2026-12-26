@@ -204,7 +204,7 @@ section:not(.hero):not(.latest):not(.watch) .btn:not(.btn-primary):not(.btn-suns
 .subscribe-cta .btns{margin-top:1rem}
 
 /* Sandee Hawk en Español (/#en-espanol and /en-espanol/) */
-#en-espanol,#latest,#new-single,#christmas-all-around,#road-to-christmas-light,#christmas-comes-to-texas,#tribute-monica,#when-heaven,#about,#music,#radio,#watch,#contact,#merch{scroll-margin-top:80px}
+#en-espanol,#latest,#new-single,#new-releases,#somewhere-between-amen-and-outlaw,#spin-it-like-a-southern-girl,#passenger-princess,#tribute-monica,#when-heaven,#about,#music,#radio,#watch,#contact,#merch{scroll-margin-top:80px}
 .espanol{border-top:4px solid var(--gold)}
 .espanol .es-h1{font-family:var(--display);font-size:clamp(2.2rem,6vw,3.2rem);color:var(--cream);letter-spacing:.01em;margin:0 0 .6em}
 .espanol .es-h1::after,.es-tracks .es-h2::after{content:"";display:block;width:64px;height:4px;margin-top:.45em;background:linear-gradient(90deg,var(--sunset),var(--gold));border-radius:2px}
@@ -229,28 +229,28 @@ section:not(.hero):not(.latest):not(.watch) .btn:not(.btn-primary):not(.btn-suns
   .es-tracks ol{columns:1}
 }
 
-/* Refreshed homepage: latest releases, Christmas collection, quieter spotlights */
+/* Refreshed homepage: latest releases, new releases and lyric videos, quieter spotlights */
 .section-intro{max-width:62ch;color:var(--muted);margin:0 0 1.6rem}
 .releases{background:linear-gradient(180deg,#f7efe2,var(--sand));padding:3.6rem 0}
-.releases h2,.christmas h2,.moments h2{margin-bottom:.45em}
+.releases h2,.spotlight h2,.moments h2{margin-bottom:.45em}
 .feature-card,.release-card,.moment-card{background:#fff;border:1px solid #eadcc4;border-radius:var(--r);box-shadow:0 6px 18px rgba(90,55,32,.12);overflow:hidden}
 .feature-card{display:grid;gap:0;margin-bottom:1.3rem}
 .feature-card img,.release-card img,.moment-card img{width:100%;aspect-ratio:1/1;object-fit:cover}
 .feature-copy,.release-body,.moment-copy{padding:1.15rem 1.2rem 1.3rem}
 .feature-copy h3,.release-card h3,.moment-copy h3{font-size:clamp(1.35rem,3vw,1.9rem);color:var(--leather);margin:0 0 .4rem}
 .feature-copy p,.release-card p,.moment-copy p{margin:0 0 .7rem}
-.release-grid,.christmas-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.release-grid,.spotlight-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
 .release-card .meta,.feature-copy .meta,.moment-copy .meta{margin-bottom:.7rem}
 .chip{display:inline-block;background:var(--dust);color:var(--leather);font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:.22rem .6rem;border-radius:999px;margin:0 0 .55rem}
 .chip-new{background:var(--sunset);color:#fff}
-.christmas{background:#1f140d;color:var(--dust);padding:3.6rem 0;border-top:4px solid var(--gold)}
-.christmas h2,.christmas .section-intro{color:var(--cream)}
-.christmas .section-intro{color:#d8c4a8}
-.christmas .release-card{background:#2a1a10;border-color:#4a3020;box-shadow:none}
-.christmas .release-card h3{color:var(--cream)}
-.christmas .meta{color:#bfa98c}
-.christmas-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.christmas .meta,.release-card .meta{white-space:nowrap}
+.spotlight{background:#1f140d;color:var(--dust);padding:3.6rem 0;border-top:4px solid var(--gold)}
+.spotlight h2,.spotlight .section-intro{color:var(--cream)}
+.spotlight .section-intro{color:#d8c4a8}
+.spotlight .release-card{background:#2a1a10;border-color:#4a3020;box-shadow:none}
+.spotlight .release-card h3{color:var(--cream)}
+.spotlight .meta{color:#bfa98c}
+.spotlight-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.spotlight .meta,.release-card .meta{white-space:nowrap}
 .moments{background:var(--cream);padding:3.6rem 0}
 .moment-grid{display:grid;gap:1.2rem}
 .moment-card{display:grid;gap:0}
@@ -266,15 +266,15 @@ section:not(.hero):not(.latest):not(.watch) .btn:not(.btn-primary):not(.btn-suns
   .moment-grid{grid-template-columns:1fr}
 }
 @media (max-width:759px){
-  .christmas-grid{grid-template-columns:1fr 1fr}
+  .spotlight-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:520px){
   .platform-bar a{font-size:.82rem;padding:.42rem .72rem}
   .release-grid{grid-template-columns:1fr 1fr;gap:.8rem}
-  .christmas-grid{grid-template-columns:1fr;gap:.8rem}
+  .spotlight-grid{grid-template-columns:1fr;gap:.8rem}
   .release-body,.feature-copy,.moment-copy{padding:.85rem .85rem 1rem}
   .release-card h3{font-size:1.05rem}
-  .christmas .meta,.release-card .meta{white-space:normal}
+  .spotlight .meta,.release-card .meta{white-space:normal}
 }
 @media (max-width:380px){
   .release-grid{grid-template-columns:1fr}
