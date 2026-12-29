@@ -334,5 +334,17 @@
     "facebookUrl": "https://www.facebook.com/reel/1134425642755608/",
     "thumbnail": "/images/weird-side-ep28-lincolnshire-poacher.jpg",
     "thumbnailAlt": "A vintage shortwave radio glowing in teal light under the words \"A folk tune hid secret spy codes\" and \"Shortwave radio. 1970s to 2008.\""
+  },
+  {
+    "number": 29,
+    "title": "Elvis Showed Up at the White House Gate at 6:30 AM. He Wanted a Badge.",
+    "kind": "singer/band",
+    "era": "1970",
+    "summary": "In December 1970, Elvis Presley took a red-eye flight to Washington and showed up at the White House gate around 6:30 in the morning with a handwritten letter for President Nixon. He wanted to become a \"Federal Agent at Large,\" checked into his hotel as Jon Burrows, and received a badge from the federal narcotics bureau that afternoon after meeting Nixon.",
+    "releaseAt": "2026-12-29T09:00:00-06:00",
+    "youtubeUrl": null,
+    "facebookUrl": null,
+    "thumbnail": "/images/weird-side-ep29-elvis-nixon-narc-badge.jpg",
+    "thumbnailAlt": "A silhouetted figure standing before a foggy columned building under the words \"Elvis asked Nixon for a federal badge\" and \"The White House. December 1970.\""
   }
 ]
